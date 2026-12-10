@@ -104,9 +104,17 @@ import {getAuth,GoogleAuthProvider,signInWithPopup,onAuthStateChanged} from "htt
 import {getFirestore,doc,getDoc,onSnapshot,writeBatch,increment,serverTimestamp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 // 1) Pega aquí la config de tu proyecto Firebase
-const firebaseConfig={apiKey:"TU_API_KEY",authDomain:"TU_PROYECTO.firebaseapp.com",projectId:"TU_PROYECTO",appId:"TU_APP_ID"};
+const firebaseConfig = {
+  apiKey: "AIzaSyAFWfD54sZSuXMgO8ZN0qDsTPucMaTVImA",
+  authDomain: "redvsblue-c3538.firebaseapp.com",
+  projectId: "redvsblue-c3538",
+  storageBucket: "redvsblue-c3538.firebasestorage.app",
+  messagingSenderId: "977009538018",
+  appId: "1:977009538018:web:7c6879d3763e52f2b9ffbb",
+  measurementId: "G-BK4LQLV4JZ"
+};
 // 2) Fecha de revelación de resultados
-const REVEAL_AT=new Date("2027-01-31T20:00:00Z");
+const REVEAL_AT=new Date("2026-12-18T00:00:00Z");
 
 const T={
  en:{vote:"Vote",about:"What is it?",ad:"Advertisement",title:"Red or blue?",votes:"votes",live:"Live count",final:"Final result",sealed:"SEALED",redL:"Red",blueL:"Blue",sealTxt:d=>`Until <b>${d}</b> you can only see how many people have voted. Then we open the box.`,
